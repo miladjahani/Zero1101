@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://github.com/miladjahani/Zero1101/stargazers"><img src="https://img.shields.io/badge/%E2%98%85_STAR-84cc16?style=for-the-badge&labelColor=0b140b&logo=github&logoColor=white" alt="Star this repository" /></a>
+  <a href="https://github.com/miladjahani/Zero1101/fork"><img src="https://img.shields.io/badge/FORK-84cc16?style=for-the-badge&labelColor=0b140b&logo=github&logoColor=white" alt="Fork" /></a>
+  <a href="https://github.com/miladjahani/Zero1101/issues"><img src="https://img.shields.io/badge/ISSUES-84cc16?style=for-the-badge&labelColor=0b140b" alt="Issues" /></a>
+  <a href="https://github.com/miladjahani/Zero1101/releases"><img src="https://img.shields.io/badge/RELEASES-84cc16?style=for-the-badge&labelColor=0b140b&logo=rocket&logoColor=white" alt="Releases" /></a>
+</p>
+
 > [!NOTE]
 > **این مخزن یک آینه (mirror) است.** توسعهٔ فعال در **[miliconfigpro-v1](https://github.com/miladjahani/miliconfigpro-v1)** انجام می‌شود. برای آخرین نسخه، مستندات، انتشارها و گزارش مشکلات به همان مخزن مراجعه کنید.
 >
