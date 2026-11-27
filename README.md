@@ -1,3 +1,8 @@
+> [!NOTE]
+> **این مخزن یک آینه (mirror) است.** توسعهٔ فعال در **[miliconfigpro-v1](https://github.com/miladjahani/miliconfigpro-v1)** انجام می‌شود. برای آخرین نسخه، مستندات، انتشارها و گزارش مشکلات به همان مخزن مراجعه کنید.
+>
+> **This repository is a mirror.** Active development continues in **[miliconfigpro-v1](https://github.com/miladjahani/miliconfigpro-v1)**.
+
 <div align="center">
 
 # ⚡ میلی‌کانفیگ پرو
